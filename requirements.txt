@@ -1,4 +1,7 @@
-dbt-duckdb
+dbt-duckdb==1.9.6
+dbt-core=1.11.1
+duckdb==1.13
 pandas
 pyarrow
 pytest
+
